@@ -1,0 +1,458 @@
+/* =========================
+   SKILLS PAGE
+========================= */
+
+.skills-page {
+
+    background: #f8fafc;
+
+    min-height: 100vh;
+
+    padding: 30px 0 60px;
+
+}
+
+
+.skills-container {
+
+    width: 90%;
+
+    max-width: 1100px;
+
+    margin: auto;
+
+}
+
+
+
+/* =========================
+   SKILLS HEADING
+========================= */
+
+.skills-heading {
+
+    text-align: center;
+
+    margin: 45px 0 45px;
+
+}
+
+
+.skills-heading span {
+
+    color: #0874ed;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+}
+
+
+.skills-heading h1 {
+
+    color: #172033;
+
+    font-size: 38px;
+
+    margin: 9px 0;
+
+}
+
+
+.skills-heading p {
+
+    color: #657184;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+}
+
+
+
+/* =========================
+   SKILLS GRID
+========================= */
+
+.skills-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+}
+
+
+
+/* =========================
+   SKILL CARD
+========================= */
+
+.skill-card {
+
+    background: #ffffff;
+
+    border: 1px solid #e1e6ed;
+
+    border-radius: 9px;
+
+    padding: 20px;
+
+    transition: 0.25s ease;
+
+}
+
+
+.skill-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #b9d5f8;
+
+    box-shadow:
+        0 10px 25px
+        rgba(8, 102, 232, 0.08);
+
+}
+
+
+
+/* =========================
+   SKILL TOP
+========================= */
+
+.skill-top {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.skill-icon {
+
+    min-width: 45px;
+
+    height: 45px;
+
+    border-radius: 7px;
+
+    background: #eaf3ff;
+
+    color: #0874ed;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 19px;
+
+}
+
+
+.skill-top h3 {
+
+    color: #172033;
+
+    font-size: 14px;
+
+    margin-bottom: 4px;
+
+}
+
+
+.skill-top span {
+
+    color: #7a8696;
+
+    font-size: 9px;
+
+}
+
+
+
+/* =========================
+   PROGRESS
+========================= */
+
+.skill-progress-info {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    margin-bottom: 7px;
+
+}
+
+
+.skill-progress-info span {
+
+    color: #7a8696;
+
+    font-size: 9px;
+
+}
+
+
+.skill-progress-info strong {
+
+    color: #0874ed;
+
+    font-size: 10px;
+
+}
+
+
+.progress-bar {
+
+    width: 100%;
+
+    height: 7px;
+
+    background: #e9eef4;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+}
+
+
+.progress-fill {
+
+    height: 100%;
+
+    background: #0874ed;
+
+    border-radius: 10px;
+
+}
+
+
+
+/* =========================
+   CURRENT SUBJECT
+========================= */
+
+.skill-subject {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 12px;
+
+    background: #f3f8ff;
+
+    border: 1px solid #dce9f8;
+
+    border-radius: 6px;
+
+    color: #0874ed;
+
+    font-size: 9px;
+
+}
+
+
+.skill-subject i {
+
+    font-size: 12px;
+
+}
+
+
+
+/* =========================
+   ADDITIONAL SKILLS
+========================= */
+
+.other-skills {
+
+    margin-top: 45px;
+
+    padding: 25px;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e6ed;
+
+    border-radius: 9px;
+
+}
+
+
+.other-skills-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.other-skills-heading i {
+
+    color: #0874ed;
+
+}
+
+
+.other-skills-heading h2 {
+
+    color: #172033;
+
+    font-size: 18px;
+
+}
+
+
+
+/* =========================
+   SKILL TAGS
+========================= */
+
+.skill-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 9px;
+
+}
+
+
+.skill-tags span {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 8px 12px;
+
+    background: #f7faff;
+
+    border: 1px solid #e1e8f0;
+
+    border-radius: 5px;
+
+    color: #526174;
+
+    font-size: 9px;
+
+}
+
+
+.skill-tags i {
+
+    color: #0874ed;
+
+    font-size: 12px;
+
+}
+
+
+
+/* =========================
+   BOTTOM BUTTON
+========================= */
+
+.skills-bottom {
+
+    text-align: center;
+
+    margin-top: 35px;
+
+}
+
+
+.back-home.bottom {
+
+    background: #0874ed;
+
+    color: #ffffff;
+
+    border-color: #0874ed;
+
+}
+
+
+.back-home.bottom:hover {
+
+    background: #075bc4;
+
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+
+    .skills-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .skills-page {
+
+        padding: 20px 0 40px;
+
+    }
+
+
+    .skills-heading {
+
+        margin: 35px 0;
+
+    }
+
+
+    .skills-heading h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .skill-card {
+
+        padding: 17px;
+
+    }
+
+}

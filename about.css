@@ -1,0 +1,650 @@
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-page {
+
+    background: #f8fafc;
+
+    min-height: 100vh;
+
+    padding: 30px 0 60px;
+
+}
+
+
+.about-container {
+
+    width: 90%;
+
+    max-width: 1150px;
+
+    margin: auto;
+
+}
+
+
+/* =========================
+   BACK HOME BUTTON
+========================= */
+
+.back-home {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 9px 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce4ed;
+
+    border-radius: 6px;
+
+    color: #0874ed;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.25s ease;
+
+}
+
+
+.back-home:hover {
+
+    background: #0874ed;
+
+    color: #ffffff;
+
+    border-color: #0874ed;
+
+    transform: translateX(-2px);
+
+}
+
+
+
+/* =========================
+   ABOUT HEADING
+========================= */
+
+.about-heading {
+
+    text-align: center;
+
+    margin: 45px 0 55px;
+
+}
+
+
+.about-heading span {
+
+    color: #0874ed;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+}
+
+
+.about-heading h1 {
+
+    color: #172033;
+
+    font-size: 38px;
+
+    margin: 9px 0;
+
+}
+
+
+.about-heading p {
+
+    color: #657184;
+
+    font-size: 12px;
+
+}
+
+
+
+/* =========================
+   MAIN ABOUT
+========================= */
+
+.about-main {
+
+    background: #ffffff;
+
+    border: 1px solid #e1e6ed;
+
+    border-radius: 10px;
+
+    padding: 45px;
+
+    display: grid;
+
+    grid-template-columns: 0.8fr 1.2fr;
+
+    gap: 60px;
+
+    align-items: center;
+
+    box-shadow:
+        0 8px 25px
+        rgba(20, 40, 70, 0.05);
+
+}
+
+
+
+/* =========================
+   PROFILE IMAGE
+========================= */
+
+.about-image {
+
+    display: flex;
+
+    justify-content: center;
+
+}
+
+
+.image-circle {
+
+    width: 280px;
+
+    height: 280px;
+
+    padding: 7px;
+
+    border-radius: 50%;
+
+    background: #0874ed;
+
+    box-shadow:
+        0 15px 35px
+        rgba(8, 116, 237, 0.18);
+
+}
+
+
+.image-circle img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    display: block;
+
+}
+
+
+
+/* =========================
+   ABOUT TEXT
+========================= */
+
+.about-small-title {
+
+    color: #0874ed;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.about-text h2 {
+
+    color: #172033;
+
+    font-size: 27px;
+
+    line-height: 1.3;
+
+    margin: 9px 0 18px;
+
+}
+
+
+.about-text > p {
+
+    color: #657184;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+    margin-bottom: 12px;
+
+}
+
+
+
+/* =========================
+   DETAILS
+========================= */
+
+.about-details {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+
+    margin-top: 22px;
+
+}
+
+
+.about-detail {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 11px;
+
+    background: #f7faff;
+
+    border: 1px solid #e5ebf2;
+
+    border-radius: 7px;
+
+}
+
+
+.about-detail > i {
+
+    color: #0874ed;
+
+    font-size: 15px;
+
+}
+
+
+.about-detail div {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+}
+
+
+.about-detail span {
+
+    color: #7a8696;
+
+    font-size: 8px;
+
+}
+
+
+.about-detail strong {
+
+    color: #263347;
+
+    font-size: 9px;
+
+}
+
+
+
+/* =========================
+   INTERESTS
+========================= */
+
+.about-interests {
+
+    margin-top: 55px;
+
+}
+
+
+.about-section-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.about-section-title i {
+
+    color: #0874ed;
+
+}
+
+
+.about-section-title h2 {
+
+    color: #172033;
+
+    font-size: 20px;
+
+}
+
+
+.interest-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 14px;
+
+}
+
+
+.interest-card {
+
+    padding: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e6ed;
+
+    border-radius: 8px;
+
+    transition: 0.25s ease;
+
+}
+
+
+.interest-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #b9d5f8;
+
+    box-shadow:
+        0 10px 25px
+        rgba(8, 102, 232, 0.08);
+
+}
+
+
+.interest-card > i {
+
+    color: #0874ed;
+
+    font-size: 21px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.interest-card h3 {
+
+    color: #172033;
+
+    font-size: 13px;
+
+    margin-bottom: 7px;
+
+}
+
+
+.interest-card p {
+
+    color: #657184;
+
+    font-size: 9px;
+
+    line-height: 1.7;
+
+}
+
+
+
+/* =========================
+   GOAL
+========================= */
+
+.about-goal {
+
+    margin-top: 40px;
+
+    padding: 25px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    background: #edf6ff;
+
+    border: 1px solid #d7e9fa;
+
+    border-radius: 9px;
+
+}
+
+
+.goal-icon {
+
+    min-width: 55px;
+
+    height: 55px;
+
+    border-radius: 50%;
+
+    background: #ffffff;
+
+    color: #0874ed;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 21px;
+
+}
+
+
+.about-goal span {
+
+    color: #0874ed;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+}
+
+
+.about-goal h2 {
+
+    color: #172033;
+
+    font-size: 18px;
+
+    margin: 5px 0 7px;
+
+}
+
+
+.about-goal p {
+
+    color: #657184;
+
+    font-size: 10px;
+
+    line-height: 1.7;
+
+}
+
+
+
+/* =========================
+   BOTTOM BUTTON
+========================= */
+
+.about-bottom {
+
+    text-align: center;
+
+    margin-top: 35px;
+
+}
+
+
+.back-home.bottom {
+
+    background: #0874ed;
+
+    color: #ffffff;
+
+    border-color: #0874ed;
+
+}
+
+
+.back-home.bottom:hover {
+
+    background: #075bc4;
+
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .about-main {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+
+        padding: 35px;
+
+    }
+
+
+    .about-image {
+
+        order: 1;
+
+    }
+
+
+    .about-text {
+
+        order: 2;
+
+    }
+
+
+    .interest-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .about-page {
+
+        padding: 20px 0 40px;
+
+    }
+
+
+    .about-heading {
+
+        margin: 35px 0;
+
+    }
+
+
+    .about-heading h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .about-main {
+
+        padding: 25px 20px;
+
+    }
+
+
+    .image-circle {
+
+        width: 220px;
+
+        height: 220px;
+
+    }
+
+
+    .about-details {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .interest-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .about-goal {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+}

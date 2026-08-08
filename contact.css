@@ -1,0 +1,476 @@
+/* =================================================
+   RESET
+================================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+body {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #f8fafc;
+
+    color: #172033;
+
+}
+
+
+
+/* =================================================
+   MAIN PAGE
+================================================= */
+
+.contact-page {
+
+    min-height: 100vh;
+
+    padding: 30px 0 50px;
+
+}
+
+
+.contact-container {
+
+    width: 90%;
+
+    max-width: 950px;
+
+    margin: auto;
+
+}
+
+
+
+/* =================================================
+   BACK HOME
+================================================= */
+
+.back-home {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 8px 13px;
+
+    background: #ffffff;
+
+    border: 1px solid #dfe5ec;
+
+    border-radius: 6px;
+
+    color: #0874ed;
+
+    text-decoration: none;
+
+    font-size: 9px;
+
+    font-weight: 600;
+
+    transition: 0.2s ease;
+
+}
+
+
+.back-home:hover {
+
+    background: #0874ed;
+
+    color: #ffffff;
+
+    border-color: #0874ed;
+
+}
+
+
+
+/* =================================================
+   HEADING
+================================================= */
+
+.contact-heading {
+
+    text-align: center;
+
+    margin: 40px 0 32px;
+
+}
+
+
+.contact-heading span {
+
+    color: #0874ed;
+
+    font-size: 8px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+}
+
+
+.contact-heading h1 {
+
+    color: #172033;
+
+    font-size: 30px;
+
+    margin: 7px 0;
+
+}
+
+
+.contact-heading p {
+
+    color: #6d7888;
+
+    font-size: 9px;
+
+    line-height: 1.6;
+
+}
+
+
+
+/* =================================================
+   CONTACT GRID
+================================================= */
+
+.contact-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 14px;
+
+}
+
+
+
+/* =================================================
+   CONTACT CARD
+================================================= */
+
+.contact-card {
+
+    display: flex;
+
+    align-items: center;
+
+    position: relative;
+
+    gap: 13px;
+
+    padding: 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e6ed;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    transition: 0.25s ease;
+
+}
+
+
+.contact-card:hover {
+
+    transform: translateY(-3px);
+
+    border-color: #bdd7f5;
+
+    box-shadow:
+        0 8px 20px
+        rgba(8, 102, 232, 0.07);
+
+}
+
+
+
+/* =================================================
+   CONTACT ICON
+================================================= */
+
+.contact-icon {
+
+    min-width: 40px;
+
+    width: 40px;
+
+    height: 40px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 7px;
+
+    font-size: 18px;
+
+    color: #0874ed;
+
+    background: #eaf3ff;
+
+}
+
+
+
+/* =================================================
+   CONTACT INFORMATION
+================================================= */
+
+.contact-info {
+
+    min-width: 0;
+
+    padding-right: 25px;
+
+}
+
+
+.contact-info span {
+
+    display: block;
+
+    color: #0874ed;
+
+    font-size: 6px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 4px;
+
+}
+
+
+.contact-info h2 {
+
+    color: #172033;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    margin-bottom: 3px;
+
+}
+
+
+.contact-info p {
+
+    color: #7b8695;
+
+    font-size: 8px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+
+}
+
+
+
+/* =================================================
+   ARROW
+================================================= */
+
+.contact-arrow {
+
+    position: absolute;
+
+    right: 14px;
+
+    color: #a2adba;
+
+    font-size: 9px;
+
+    transition: 0.2s ease;
+
+}
+
+
+.contact-card:hover .contact-arrow {
+
+    color: #0874ed;
+
+    transform: translate(2px, -2px);
+
+}
+
+
+
+/* =================================================
+   CONTACT NOTE
+================================================= */
+
+.contact-note {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 25px;
+
+    padding: 12px;
+
+    background: #f1f7ff;
+
+    border: 1px solid #dceafb;
+
+    border-radius: 6px;
+
+}
+
+
+.contact-note i {
+
+    color: #0874ed;
+
+    font-size: 10px;
+
+}
+
+
+.contact-note p {
+
+    color: #667487;
+
+    font-size: 8px;
+
+}
+
+
+
+/* =================================================
+   BOTTOM BUTTON
+================================================= */
+
+.bottom-home {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 25px;
+
+}
+
+
+.bottom-home .back-home {
+
+    background: #0874ed;
+
+    color: #ffffff;
+
+    border-color: #0874ed;
+
+}
+
+
+.bottom-home .back-home:hover {
+
+    background: #075bc4;
+
+}
+
+
+
+/* =================================================
+   TABLET
+================================================= */
+
+@media (max-width: 700px) {
+
+    .contact-container {
+
+        width: 92%;
+
+    }
+
+
+    .contact-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+
+/* =================================================
+   MOBILE
+================================================= */
+
+@media (max-width: 500px) {
+
+    .contact-page {
+
+        padding-top: 20px;
+
+    }
+
+
+    .contact-heading {
+
+        margin: 30px 0 25px;
+
+    }
+
+
+    .contact-heading h1 {
+
+        font-size: 26px;
+
+    }
+
+
+    .contact-card {
+
+        padding: 13px;
+
+    }
+
+
+    .contact-icon {
+
+        min-width: 37px;
+
+        width: 37px;
+
+        height: 37px;
+
+        font-size: 16px;
+
+    }
+
+}
